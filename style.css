@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  font-family: 'Noto Sans', 'Malgun Gothic', -apple-system, 'Segoe UI', Arial, sans-serif;
+  color: #1f2328;
+  background: #fff;
+  line-height: 1.6;
+}
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 48px 24px 24px;
+}
+h1 {
+  font-size: 28px;
+  margin: 0 0 8px;
+}
+h2 {
+  font-size: 18px;
+  margin: 32px 0 8px;
+}
+.lead {
+  font-size: 17px;
+  color: #444;
+}
+.muted {
+  color: #777;
+  font-size: 14px;
+}
+a {
+  color: #1155cc;
+}
+footer {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+  color: #888;
+  font-size: 13px;
+  border-top: 1px solid #eee;
+}
